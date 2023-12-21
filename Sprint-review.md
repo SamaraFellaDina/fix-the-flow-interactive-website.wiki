@@ -1,14 +1,3 @@
-**Groepje 1**
-
-Akiko & abeer
-hebben een dropdown menu gemaakt met daarnaast een chatfunctie gemaakt om onder elkaar te appen.
-
-![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/8d954fc0-a529-4af6-8489-e8a62d305a6a)
-
-* Feedback 
-  * Leuk gespeeld met de shadow, moeten alleen kijken naar de uitlijning. 
-  * Dropdown menu erg goed over na gedacht, alleen een pop-up menu vraagt meer aandacht voor de volgende keer. 
-  
 
 # Wat voor feedback heb ik gekregen? 
 Lars vroeg zich in het begin af waarom we als groep nu individueel werken. Waarop ik reageerde we deze stap hebben gemaakt om optimaal te kunnen leren van de stof die we hebben gekregen. 
@@ -33,3 +22,28 @@ Door middel van deze feedback kan ik kijken wat ik voor volgende sprints allemaa
   * Hierbij kreeg ik de tip om er opteminst 1 uur aan te zitten om deze vormgeving goed te maken
 * Kijk naar primaire, secundaire en tertiare kleuren. 
   * Deze sprint heb ik veel verschillende variaties voor knoppen. Voor de volgende keer is het fijn om een soort living styleguide te maken om dit duidelijk op een plek te hebben 
+
+# Feedback van anderen
+
+## Feedback van mijn groepje
+Ook [Riley](https://github.com/rileyesther/fix-the-flow-interactive-website), [Jasper](https://github.com/Treppord/fix-the-flow-interactive-website), [Sascha](https://github.com/saschavanvliet/fix-the-flow-interactive-website) en [Nadira](https://github.com/Naddybs/fix-the-flow-interactive-website) hebben individueel gewerkt. Wat hebben hun gemaakt?
+
+### Riley
+### Jasper
+### Sascha
+### Nadira
+
+
+## Feedback van andere squads
+
+**Groepje 1**
+
+Akiko & abeer
+hebben een dropdown menu gemaakt met daarnaast een chatfunctie gemaakt om onder elkaar te appen.
+
+![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/8d954fc0-a529-4af6-8489-e8a62d305a6a)
+
+* Feedback 
+  * Leuk gespeeld met de shadow, moeten alleen kijken naar de uitlijning. 
+  * Dropdown menu erg goed over na gedacht, alleen een pop-up menu vraagt meer aandacht voor de volgende keer. 
+  
