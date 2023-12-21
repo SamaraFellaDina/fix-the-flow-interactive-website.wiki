@@ -8,7 +8,12 @@ hebben een dropdown menu gemaakt met daarnaast een chatfunctie gemaakt om onder 
 * Feedback 
   * Leuk gespeeld met de shadow, moeten alleen kijken naar de uitlijning. 
   * Dropdown menu erg goed over na gedacht, alleen een pop-up menu vraagt meer aandacht voor de volgende keer. 
-  * 
   
 
 # Wat voor feedback heb ik gekregen? 
+* Ze vonden het erg goed dat ik met wireframes heb gewerkt
+  * Sommige frontenders bij Funda doen deze stap ook niet, maar hij is erg fundamenteel. 
+  * Blijf dit doen :)
+* De volgende keer dat je presenteert, probeer meer dummy content in te voegen
+  * Dus ik heb nu twee dezelfde afbeeldingen ingevoegd, zorg dat het meer op een prototype gaat lijken
+* Erg goed dat je een variatie aan knoppen gebruikt. Alleen bij het formulier is er te veel variatie. Van de terug knop zou je een iccoon kunnen maken, omdat het nu te veel aandacht vraagt aan de gebruiker
