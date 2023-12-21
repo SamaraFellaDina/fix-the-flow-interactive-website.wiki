@@ -19,5 +19,17 @@ Lars vroeg zich in het begin af waarom we als groep nu individueel werken. Waaro
 * De volgende keer dat je presenteert, probeer meer dummy content in te voegen
   * Dus ik heb nu twee dezelfde afbeeldingen ingevoegd, zorg dat het meer op een prototype gaat lijken
 * Erg goed dat je een variatie aan knoppen gebruikt. Alleen bij het formulier is er te veel variatie. Van de terug knop zou je een iccoon kunnen maken, omdat het nu te veel aandacht vraagt aan de gebruiker.
+
+![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/91105d9f-4535-4b7b-af4f-85ce5b9ad968)
+
+Hierbij was het erg veel prikkels in een. Hier wil je eigenlijk een knop ipv "terug". 
+
 * Goed dat je enigzins in de huisstijl van Funda hebt gewerkt, maar ook wat eigen dingen hebt uitgeprobeerd. 
-* Goed idee om mensen zo goed neerlegt hoe ze de lijsten kunnen delen met anderen
+* Goed idee om mensen zo goed neerlegt hoe ze de lijsten kunnen delen met anderen.
+
+## Wat neem je mee voor de volgende keer?
+Door middel van deze feedback kan ik kijken wat ik voor volgende sprints allemaal wil meenemen. 
+* Zorg dat je prototype zo optimaal mogelijk eruitziet
+  * Hierbij kreeg ik de tip om er opteminst 1 uur aan te zitten om deze vormgeving goed te maken
+* Kijk naar primaire, secundaire en tertiare kleuren. 
+  * Deze sprint
