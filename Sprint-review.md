@@ -11,9 +11,13 @@ hebben een dropdown menu gemaakt met daarnaast een chatfunctie gemaakt om onder 
   
 
 # Wat voor feedback heb ik gekregen? 
+Lars vroeg zich in het begin af waarom we als groep nu individueel werken. Waarop ik reageerde we deze stap hebben gemaakt om optimaal te kunnen leren van de stof die we hebben gekregen. 
+
 * Ze vonden het erg goed dat ik met wireframes heb gewerkt
   * Sommige frontenders bij Funda doen deze stap ook niet, maar hij is erg fundamenteel. 
   * Blijf dit doen :)
 * De volgende keer dat je presenteert, probeer meer dummy content in te voegen
   * Dus ik heb nu twee dezelfde afbeeldingen ingevoegd, zorg dat het meer op een prototype gaat lijken
-* Erg goed dat je een variatie aan knoppen gebruikt. Alleen bij het formulier is er te veel variatie. Van de terug knop zou je een iccoon kunnen maken, omdat het nu te veel aandacht vraagt aan de gebruiker
+* Erg goed dat je een variatie aan knoppen gebruikt. Alleen bij het formulier is er te veel variatie. Van de terug knop zou je een iccoon kunnen maken, omdat het nu te veel aandacht vraagt aan de gebruiker.
+* Goed dat je enigzins in de huisstijl van Funda hebt gewerkt, maar ook wat eigen dingen hebt uitgeprobeerd. 
+* Goed idee om mensen zo goed neerlegt hoe ze de lijsten kunnen delen met anderen
