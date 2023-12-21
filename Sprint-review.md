@@ -36,6 +36,9 @@ Ook [Riley](https://github.com/rileyesther/fix-the-flow-interactive-website), [J
 ### Sascha
 ### Nadira
 
+![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/f81890ef-454e-45fe-8460-dac24316ca14)
+
+
 
 ## Feedback van andere squads
 
