@@ -8,6 +8,7 @@ Lars vroeg zich in het begin af waarom we als groep nu individueel werken. Waaro
 * De volgende keer dat je presenteert, probeer meer dummy content in te voegen
   * Dus ik heb nu twee dezelfde afbeeldingen ingevoegd, zorg dat het meer op een prototype gaat lijken
 * Erg goed dat je een variatie aan knoppen gebruikt. Alleen bij het formulier is er te veel variatie. Van de terug knop zou je een iccoon kunnen maken, omdat het nu te veel aandacht vraagt aan de gebruiker.
+* Goed dat je mobile first hebt gewerkt.
 
 ![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/91105d9f-4535-4b7b-af4f-85ce5b9ad968)
 
