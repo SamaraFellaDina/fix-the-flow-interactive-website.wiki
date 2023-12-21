@@ -32,4 +32,4 @@ Door middel van deze feedback kan ik kijken wat ik voor volgende sprints allemaa
 * Zorg dat je prototype zo optimaal mogelijk eruitziet
   * Hierbij kreeg ik de tip om er opteminst 1 uur aan te zitten om deze vormgeving goed te maken
 * Kijk naar primaire, secundaire en tertiare kleuren. 
-  * Deze sprint
+  * Deze sprint heb ik veel verschillende variaties voor knoppen. Voor de volgende keer is het fijn om een soort living styleguide te maken om dit duidelijk op een plek te hebben 
