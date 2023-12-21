@@ -30,6 +30,9 @@ Ook [Riley](https://github.com/rileyesther/fix-the-flow-interactive-website), [J
 
 ### Riley
 ### Jasper
+
+![image](https://github.com/SamaraFellaDina/fix-the-flow-interactive-website/assets/144009778/1412203c-9093-4efa-8ea5-01973bee06a7)
+
 ### Sascha
 ### Nadira
 
